@@ -9,7 +9,7 @@ app.get("/", (req, res) => {
 });
 
 app.get ('/produtos', (req, res) => {
-    res.json( [{nome: 'celular'}, {nome: 'TV'}, {nome: 'Notebook'}])
+    res.json( [{nome: 'celular'}, {nome: 'TV'}, {nome: 'Notebook'}, {nome: 'Geladeira'}] );
 })
 
 const PORT = 3000;
