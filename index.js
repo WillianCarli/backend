@@ -8,6 +8,10 @@ app.get("/", (req, res) => {
     });
 });
 
+app.get ('/produtos', (req, res) => {
+    res.json( [{nome: 'celular'}, {nome: 'TV'}, {nome: 'Notebook'}])
+})
+
 const PORT = 3000;
 
 app.listen(process.env.PORT || PORT, () => {
